@@ -22,6 +22,16 @@ I build interfaces for decisions people make in the moment. What just happened i
 - **From hardware to a readable alert.** In Munich I built the [ESP32-S3 display interface](https://github.com/0xKomar/munich-hackathon-tum/commit/9a0006a) and [sensor-to-OLED bridge](https://github.com/0xKomar/munich-hackathon-tum/commit/5c6d6a5). A missing signal has its own state so it cannot be mistaken for an all-clear.
 - **Voice and accessibility.** For Sight to Sound I added [scene-level questions and live voice support](https://github.com/0xKomar/google_hackathon_t4/commit/92a7730). A viewer can pause and ask about an object or action at that point in the video.
 - **Product interfaces.** I worked on [shopping and account personalization](https://github.com/0xKomar/hackathonstartwarsaw/commit/70f6add) for bosCart and published the [breLock demo site](https://github.com/0xKomar/stronabrelock). The [later breLock prototype](https://github.com/0xKomar/brelok) adds motion sensing to the original proximity signal.
+- **Transit data.** For UrbanFlow I connected [GTFS Realtime vehicle updates](https://github.com/0xKomar/TBN/commit/7e2709c) to the backend and added the [dispatch decision module](https://github.com/0xKomar/TBN/commit/ce3a935).
+
+## OtaPath and VCScout in use
+
+<p align="center">
+  <a href="https://github.com/0xKomar/OtaPath"><img src="https://raw.githubusercontent.com/0xKomar/OtaPath/main/docs/screenshots/patient-explore.png" width="22%" alt="OtaPath walking map on a phone"></a>
+  <a href="https://github.com/0xKomar/vcscout"><img src="https://raw.githubusercontent.com/0xKomar/vcscout/main/docs/screenshots/relationship-graph.png" width="74%" alt="VCScout investor relationship graph"></a>
+</p>
+
+For [OtaPath](https://github.com/0xKomar/OtaPath/commit/d665b65), I published the app and its video demo together. Walkers explore nearby places on a map. In [VCScout](https://github.com/0xKomar/vcscout/commit/135c216), I built a graph that lets founders trace possible introductions to investors. Both screenshots use demo data.
 
 ## More prototypes
 
